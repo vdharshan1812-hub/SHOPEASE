@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ShopEase - Shopping App</title>
+
+    <link rel="stylesheet" href="5.css">
+    <script src="5.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+        <nav class="navbar">
+
+            <h2>ShopEase</h2>
+
+            <div class="cart-icon">
+                🛒 Cart
+                <span id="cartCount">0</span>
+            </div>
+
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <h1>Our Products</h1>
+
+        <p class="subtitle">
+            Find your favourite products at the best prices.
+        </p>
+
+        <!-- Product Section -->
+
+        <section id="productList" class="product-container"
+                 aria-label="Available products">
+        </section>
+
+        <!-- Shopping Cart -->
+
+        <section class="cart-section">
+
+            <h2>Shopping Cart</h2>
+
+            <div id="cartItems">
+                <p class="empty">Your cart is empty.</p>
+            </div>
+
+            <div class="cart-summary">
+
+                <h3>
+                    Total:
+                    <span id="totalPrice">₹0</span>
+                </h3>
+
+                <button id="checkoutBtn" disabled>
+                    Proceed to Checkout
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Checkout Modal -->
+
+    <div id="checkoutModal" class="modal" hidden>
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-btn"
+                    aria-label="Close checkout preview">
+                ×
+            </button>
+
+            <h2>Order Summary</h2>
+
+            <div id="orderSummary"></div>
+
+            <h3>
+                Grand Total:
+                <span id="modalTotal">₹0</span>
+            </h3>
+
+            <p class="notice">
+                This is a demo checkout. No payment is collected.
+            </p>
+
+            <button id="confirmBtn">
+                Confirm Demo Order
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+        <p>© 2026 ShopEase. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
